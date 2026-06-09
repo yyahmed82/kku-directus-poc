@@ -1,0 +1,13 @@
+{
+  "name": "kku-directus-bootstrap",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Applies the KKU portal schema and demo seed data to a running Directus instance.",
+  "scripts": {
+    "bootstrap": "node bootstrap.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
